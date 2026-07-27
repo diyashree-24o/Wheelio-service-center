@@ -184,7 +184,7 @@ The website is optimized for:
 
 ## 👩‍💻 Developer
 
-**Diya V**
+**Diyashree V**
 
 Internship Project
 
